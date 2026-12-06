@@ -145,6 +145,15 @@
   }
 }
 
+.author__cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .65rem;
+  margin: .75rem 0;
+  font-size: .875rem;
+  line-height: 1.4;
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;
@@ -235,6 +244,10 @@
 
   li {
     white-space: nowrap;
+  }
+
+  .author__employer {
+    white-space: normal;
   }
 
   a {

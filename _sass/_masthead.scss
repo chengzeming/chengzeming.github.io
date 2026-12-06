@@ -34,12 +34,53 @@
 }
 
 .masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  .greedy-nav {
+    flex: 1;
+    min-width: 0;
+    min-height: 2.5rem;
+    display: flex;
+    align-items: center;
+
+    button:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 2px;
+    }
+
+    .navicon {
+      display: block;
+    }
+  }
 
   ul {
     margin: 0;
     padding: 0;
     clear: both;
     list-style-type: none;
+  }
+}
+
+.masthead__language {
+  flex-shrink: 0;
+  padding: .5rem 0;
+  font-weight: 700;
+}
+
+.no-js .masthead {
+  position: static;
+
+  .greedy-nav {
+    button {
+      display: none;
+    }
+
+    .visible-links {
+      display: flex;
+      flex-wrap: wrap;
+    }
   }
 }
 

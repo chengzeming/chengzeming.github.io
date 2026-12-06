@@ -4,6 +4,7 @@ layout: compress
 
 <!doctype html>
 {% assign page_lang = page.lang | default: site.lang | default: "zh-CN" %}
+{% assign home_lang = page_lang | split: "-" | first %}
 <html lang="{{ page_lang | escape }}" class="no-js">
   <head>
     {% include head.html %}
@@ -30,11 +31,15 @@ layout: compress
 
     {% include scripts.html %}
 
-<div class="footer_site">
-<hr/>
-<div class="footer_copyright">
-  陕西师范大学 教育实验经济研究所 成则鸣
-</div>
-</div>
+    <footer class="footer_site">
+      <hr>
+      <div class="footer_copyright">
+        {% if home_lang == "en" %}
+          Zeming Cheng · Center for Experimental Economics in Education, Shaanxi Normal University
+        {% else %}
+          成则鸣 · 陕西师范大学教育实验经济研究所
+        {% endif %}
+      </div>
+    </footer>
   </body>
 </html>

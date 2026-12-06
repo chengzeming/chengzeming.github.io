@@ -107,3 +107,30 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.page__content {
+  .cv-section-heading, .cv-project-heading, .cv-project-details, .cv-entries {
+    font-family: Georgia, "Times New Roman", "Songti SC", SimSun, serif;
+  }
+
+  .cv-section-heading {
+    margin: 1.4em 0 0.3em;
+    padding-bottom: 0.15em;
+    border-bottom: 1px solid #777;
+    font-size: 1.2em;
+  }
+
+  .cv-project-heading {
+    margin: 0.8em 0 0.15em;
+    font-size: 1.05em;
+  }
+
+  .cv-project-details, .cv-entries {
+    margin: 0 0 0.65em;
+    line-height: 1.5;
+  }
+
+  .cv-project-details {
+    padding-inline-start: 0.85em;
+  }
+}

@@ -39,7 +39,7 @@ I am a master’s student in experimental economics at the Center for Experiment
 
 - Tang, B., **Cheng, Z.**, Liu, H., Chang, F., Lin, X., & Shi, Y. (2026). Dual-teacher livestreamed science class with hands-on kits: Evidence from a randomized controlled trial in rural China. Major revision.
 - Tang, B., Lin, X., **Cheng, Z.**, Xiao, S., Ma, Y., Bai, Y., Liu, H., Chang, F., Guan, H., & Shi, Y. (2026). Digital peer information and academic achievements in CAL: A randomized controlled trial in rural western China. Under review.
-- Tang, B., **Cheng, Z.**, Ma, Y., Chang, F., Liu, H., & Shi, Y. (2026). Surname peer effects: Impacts and mechanisms. Working paper (co-corresponding author).
+- Tang, B., **Cheng, Z.**, Ma, Y., Chang, F., Liu, H., & Shi, Y. (2026). Surname peer effects: Impacts and mechanisms. Working paper.
 
 [gender-peer-effects]: https://doi.org/10.1016/j.asieco.2026.102217
 [digital-access]: https://doi.org/10.1371/journal.pone.0349438

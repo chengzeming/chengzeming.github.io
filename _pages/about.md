@@ -42,7 +42,7 @@ redirect_from:
 
 - Tang, B., **Cheng, Z.**, Liu, H., Chang, F., Lin, X., & Shi, Y. (2026). Dual-teacher livestreamed science class with hands-on kits: Evidence from a randomized controlled trial in rural China. 大修返修。
 - Tang, B., Lin, X., **Cheng, Z.**, Xiao, S., Ma, Y., Bai, Y., Liu, H., Chang, F., Guan, H., & Shi, Y. (2026). Digital peer information and academic achievements in CAL: A randomized controlled trial in rural western China. 在审。
-- Tang, B., **Cheng, Z.**, Ma, Y., Chang, F., Liu, H., & Shi, Y. (2026). Surname peer effects: Impacts and mechanisms. 工作论文，共同通讯作者。
+- Tang, B., **Cheng, Z.**, Ma, Y., Chang, F., Liu, H., & Shi, Y. (2026). Surname peer effects: Impacts and mechanisms. 工作论文。
 
 [gender-peer-effects]: https://doi.org/10.1016/j.asieco.2026.102217
 [digital-access]: https://doi.org/10.1371/journal.pone.0349438

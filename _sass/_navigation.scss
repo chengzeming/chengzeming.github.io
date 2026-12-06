@@ -201,6 +201,31 @@
     cursor: pointer;
   }
 
+  a[aria-current="location"] {
+    font-weight: 700;
+  }
+
+  button[data-section-label]:not([data-section-label=""]):not(.hidden) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem;
+    max-width: 48%;
+    font-weight: 700;
+
+    &::before {
+      content: attr(data-section-label);
+      max-width: 9rem;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .navicon {
+      flex-shrink: 0;
+    }
+  }
+
   .visible-links {
     display: table;
 
@@ -209,8 +234,6 @@
       vertical-align: middle;
 
       &:first-child {
-        font-weight: bold;
-
         a {
           margin-left: 0;
         }

@@ -39,5 +39,8 @@
     {% if author.orcid %}
       <li><a href="{{ author.orcid | escape }}" itemprop="sameAs"><i class="ai ai-fw ai-orcid-square" aria-hidden="true"></i> ORCID</a></li>
     {% endif %}
+    {% if author.googlescholar %}
+      <li><a href="{{ author.googlescholar | escape }}" itemprop="sameAs"><i class="ai ai-fw ai-google-scholar-square" aria-hidden="true"></i> Google Scholar</a></li>
+    {% endif %}
   </ul>
 </div>

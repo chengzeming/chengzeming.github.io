@@ -1,12 +1,33 @@
 main:
-  - title: "简介"
-    url: "/#about-me"
+  - title: "教育背景"
+    url: "/#-xl"
 
-  - title: "研究"
+  - title: "研究兴趣"
+    url: "/#research-interests"
+
+  - title: "已发表及已接收论文"
     url: "/#-lw"
 
-  - title: "项目"
+  - title: "返修与工作论文"
+    url: "/#dual-teacher-study"
+
+  - title: "科研经历与参与项目"
     url: "/#-xm"
 
-  - title: "学术履历"
-    url: "/#-xl"
+  - title: "学习与国际交流"
+    url: "/#-jl"
+
+  - title: "学术会议"
+    url: "/#-hy"
+
+  - title: "政策报告"
+    url: "/#-policy"
+
+  - title: "荣誉与奖励"
+    url: "/#-honors"
+
+  - title: "专业技能"
+    url: "/#-skills"
+
+  - title: "学术服务"
+    url: "/#academic-service"

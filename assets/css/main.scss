@@ -12,6 +12,7 @@
 
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
+@import "fonts";
 @import "mixins";
 @import "vendor/susy/susy";
 
@@ -109,10 +110,6 @@ h1:before, .anchor:before {
 }
 
 .page__content {
-  .cv-section-heading, .cv-project-heading, .cv-project-details, .cv-entries {
-    font-family: Georgia, "Times New Roman", "Songti SC", SimSun, serif;
-  }
-
   .cv-section-heading {
     margin: 1.4em 0 0.3em;
     padding-bottom: 0.15em;

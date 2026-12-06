@@ -13,9 +13,9 @@ redirect_from:
 
 # 成则鸣 · Zeming Cheng
 
-我是陕西师范大学教育实验经济研究所实验经济学硕士生，预计于 2027 年 6 月毕业。
+<span class="anchor" id="research-interests"></span>
 
-[学校邮箱](mailto:{{ site.author.email }})
+我是陕西师范大学教育实验经济研究所实验经济学硕士生，预计于 2027 年 6 月毕业。我的研究兴趣包括劳动经济学、教育经济学和实验经济学，主要关注农村教育与人力资本形成。我参与农村学校的随机干预实验，并用微观计量方法研究学生的学业表现和非认知能力发展。
 
 <span class="anchor" id="-xl"></span>
 
@@ -24,20 +24,14 @@ redirect_from:
 - **陕西师范大学** · 经济学硕士，实验经济学（2024.09–2027.06，预计）。
 - **山西财经大学** · 理学学士，统计学（2020.09–2024.06）。
 
-<span class="anchor" id="research-interests"></span>
-
-## 研究兴趣
-
-我的研究兴趣包括劳动经济学、教育经济学和实验经济学，主要关注农村教育与人力资本形成。我参与农村学校的随机干预实验，并用微观计量方法研究学生的学业表现和非认知能力发展。
-
 <span class="anchor" id="-lw"></span>
 
 ## 已发表及已接收论文
 
 - Tang, B., **Cheng, Z.**, Ma, Y., Liu, H., Lin, X., & Shi, Y. (2026). [Gender composition, peer effects and human capital formation: Evidence from rural China][gender-peer-effects]. *Journal of Asian Economics*, 105, 102217.
 - Tang, B., **Cheng, Z.**, Lin, X., Cao, Y., Xiao, S., Ma, Y., & Gao, K. (2026). [Does digital access translate into human capital gains? Assessing information technology use effects on cognitive and non-cognitive development of students in Western Rural China][digital-access]. *PLOS One*, 21(6), e0349438.
-- Tang, B., **Cheng, Z.**, Lin, X., Ma, Y., Li, X., Shi, Y., & Liu, H. (2026). [Regional innovation-driven platforms and entrepreneurial confidence: Evidence from technology-based SMEs in China](https://doi.org/10.3390/su18125805). *Sustainability*, 18(12), 5805.（共同通讯作者）
-- Shi, Y., Tang, B., & **Cheng, Z.** (2026). Human capital accumulation and high-quality economic development: Twenty years of practice and experience with randomized controlled trials in China’s rural education. *China Economic Journal*, 1–28. 2026 年 12 月 2 日在线发表。
+- Tang, B., **Cheng, Z.**, Lin, X., Ma, Y., Li, X., Shi, Y., & Liu, H. (2026). [Regional innovation-driven platforms and entrepreneurial confidence: Evidence from technology-based SMEs in China](https://doi.org/10.3390/su18125805). *Sustainability*, 18(12), 5805.
+- Shi, Y., Tang, B., & **Cheng, Z.** (2026). [Human capital accumulation and high-quality economic development: Twenty years of practice and experience with randomized controlled trials in China’s rural education](https://doi.org/10.1080/17538963.2027.2768728). *China Economic Journal*, 1–28.
 - Tang, B., Lin, X., **Cheng, Z.**, Chang, F., Liu, H., & Shi, Y. (2026). [From siblings to skills: How does sibling structure shape children’s academic achievement and non-cognitive development in rural Northwest China?](https://doi.org/10.1016/j.actpsy.2026.106873) *Acta Psychologica*, 266, 106873.
 - Gao, K., Zhang, H., **Cheng, Z.**, & Tang, B. (2026). [Empowerment or exposure? Digital literacy and the vulnerabilities of trust in strangers among older adults: Evidence from China](https://doi.org/10.3390/bs16040497). *Behavioral Sciences*, 16(4), 497.
 - Tang, B., Xiao, S., Lin, X., **Cheng, Z.**, Qin, Y., Shi, Y., & Chang, F. (2026). [The effect of boarding on students’ noncognitive skills: Evidence from rural education in Northwest China](https://doi.org/10.1186/s12889-026-28342-9). *BMC Public Health*, 26, 2609.

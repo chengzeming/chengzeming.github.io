@@ -3,7 +3,8 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="en" class="no-js">
+{% assign page_lang = page.lang | default: site.lang | default: "zh-CN" %}
+<html lang="{{ page_lang | escape }}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}

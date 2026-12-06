@@ -1,28 +1,12 @@
-# main links
 main:
   - title: "简介"
     url: "/#about-me"
 
-  - title: "教育背景"
-    url: "/#-xl"
-
-  - title: "研究论文"
+  - title: "研究"
     url: "/#-lw"
 
-  - title: "科研项目"
+  - title: "项目"
     url: "/#-xm"
 
-  - title: "国际交流与学术训练"
-    url: "/#-jl"
-
-  - title: "学术会议"
-    url: "/#-hy"
-
-  - title: "政策报告"
-    url: "/#-policy"
-
-  - title: "荣誉奖励"
-    url: "/#-honors"
-
-  - title: "技能"
-    url: "/#-skills"
+  - title: "学术履历"
+    url: "/#-xl"
